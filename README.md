@@ -1,17 +1,22 @@
-# Amiel Trinidad: GTM Engineering Portfolio
+# Aim Trinidad: GTM Engineering & RevOps Portfolio
 
-Static portfolio hosted on GitHub Pages at `https://trinidadamiel.github.io`.
+Single-page static portfolio hosted on GitHub Pages at `https://trinidadamiel.github.io`.
 
 ## What is inside
 
-- `index.html`: Main portfolio landing page and case study index (Kameleoon, Muck Rack, Vanta, Jobber).
-- `styles.css`: Warm Parchment (`#F1EDE4`) and Forest Green (`#183628`) palette matching the GTME video kit.
-- `.nojekyll`: Tells GitHub Pages to serve plain HTML and CSS directly.
+- `index.html`: Single-column portfolio covering Selected Work (Kameleoon, Muck Rack, Vanta, Jobber), Notes & Teardowns, Connect pills, and an in-page detail sheet (`<dialog>`).
+- `styles.css`: Deep Pine (`#111915`) and Persimmon (`#DF7B4A`) dark palette with Newsreader and DM Sans typography.
+- `app.js`: Small ES module handling the morphing detail sheet (View Transitions with WAAPI FLIP fallback), sliding note-row highlight, magnetic Connect pills, and one-click email copy.
+- `assets/favicon.svg` and `assets/share.jpg`: Site icon and Open Graph preview image.
+- `DESIGN.md`: Documented tokens, typography scale, spacing rhythm, and motion rules.
+- `.nojekyll`: Serves static HTML, CSS, and JS directly on GitHub Pages with no build step.
 
 ## Local preview
 
-Open `index.html` directly in a browser or run:
+Run a local static server from the repository root:
 
 ```sh
 python3 -m http.server 8000
 ```
+
+Then open `http://localhost:8000`.

@@ -1,184 +1,325 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-palette="pine">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amiel Trinidad | GTM Engineering Portfolio</title>
-  <meta name="description" content="GTM Engineering case studies, outbound systems, Clay architectures, and AI workflows built by Amiel Trinidad.">
+  <title>Aim Trinidad | GTM Engineering &amp; RevOps</title>
+  <meta name="description" content="GTM Engineering case studies, outbound research systems, Clay architectures, and HubSpot scoring models built by Aim Trinidad.">
+  <meta name="theme-color" content="#111915">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trinidadamiel.github.io/">
+  <meta property="og:title" content="Aim Trinidad | GTM Engineering &amp; RevOps">
+  <meta property="og:description" content="Outbound systems that decide who to contact and who to skip. Case studies and teardowns by Aim Trinidad.">
+  <meta property="og:image" content="https://trinidadamiel.github.io/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aim Trinidad | GTM Engineering &amp; RevOps">
+  <meta name="twitter:description" content="Outbound systems that decide who to contact and who to skip. Case studies and teardowns by Aim Trinidad.">
+  <meta name="twitter:image" content="https://trinidadamiel.github.io/assets/share.jpg">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400..500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#work">Skip to case studies</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-bar">
-      <a class="wordmark" href="/">Amiel Trinidad</a>
-      <nav aria-label="Primary">
-        <a href="#work">Case Studies</a>
-        <a href="#method">How I Build</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="intro wrap">
-      <div class="intro-grid">
-        <div class="intro-headline">
-          <h1>Outbound systems that decide <em>who to contact</em> and who to skip.</h1>
-        </div>
-        <div class="intro-meta">
-          <p class="lead">
-            I build B2B go-to-market research workflows, Clay table architectures, HubSpot scoring models, and AI agents. Every case study below starts from public market evidence instead of generic list blasts.
-          </p>
-          <dl class="facts">
-            <div>
-              <dt>Focus</dt>
-              <dd>GTM Engineering, Outbound Systems, RevOps</dd>
-            </div>
-            <div>
-              <dt>Stack</dt>
-              <dd>Clay, HubSpot, Claude + MCPs, Apify, Python</dd>
-            </div>
-            <div>
-              <dt>Based in</dt>
-              <dd>Canada (Pacific Time, Eastern Time overlap)</dd>
-            </div>
-          </dl>
-        </div>
+  <div class="page">
+    <header class="site-header enter" style="--enter-delay: 0ms;">
+      <div class="header-identity">
+        <a class="wordmark" href="#top" id="top">Aim Trinidad</a>
+        <p class="role-subtitle">GTM Engineering &amp; RevOps</p>
       </div>
-    </section>
+      <p class="location-cue" aria-label="Based in Canada, Pacific and Eastern Time">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Canada · PT / ET</span>
+      </p>
+    </header>
 
-    <section id="work" class="work wrap" aria-labelledby="work-heading">
-      <div class="section-head">
-        <h2 id="work-heading">Selected GTM Case Studies</h2>
-        <p class="section-note">Built from scratch to test ICP diagnosis, off-Clay sourcing, low-credit enrichment waterfalls, and signal-tied copy.</p>
-      </div>
-
-      <ol class="ledger">
-        <li class="ledger-row ledger-featured">
-          <div class="ledger-date">
-            <time datetime="2026-12-13">2026-12-13</time>
-            <span class="status status-active">In progress</span>
-          </div>
-          <div class="ledger-main">
-            <h3>Kameleoon</h3>
-            <p class="ledger-scope">B2B SaaS · AI Experimentation &amp; CRO · North America Mid-Market E-Commerce</p>
-            <p class="ledger-summary">
-              Designed an outbound pipeline around live HTML script detection (Optimizely, VWO, AB Tasty, Adobe Target) paired with free PageSpeed checks before spending paid credits on job-board signals, routed into HubSpot custom properties and lead tiers.
-            </p>
-          </div>
-          <div class="ledger-tags">
-            <span>HTML Tech Detection</span>
-            <span>PageSpeed Gate</span>
-            <span>HubSpot Scoring</span>
-          </div>
-        </li>
-
-        <li class="ledger-row">
-          <div class="ledger-date">
-            <time datetime="2026-12-07">2026-12-07</time>
-            <span class="status">Completed</span>
-          </div>
-          <div class="ledger-main">
-            <h3>Muck Rack</h3>
-            <p class="ledger-scope">B2B SaaS · PR &amp; Media Intelligence · US &amp; Canada PR Agencies</p>
-            <p class="ledger-summary">
-              Isolated a finite agency target market instead of pulling noisy Apollo industry filters, detected internal PR tools through live job descriptions, and structured a low-friction 10-journalist comparison offer.
-            </p>
-          </div>
-          <div class="ledger-tags">
-            <span>Finite SOM</span>
-            <span>Job-Desc Signals</span>
-            <span>Offer Design</span>
-          </div>
-        </li>
-
-        <li class="ledger-row">
-          <div class="ledger-date">
-            <time datetime="2026-12-05">2026-12-05</time>
-            <span class="status">Completed</span>
-          </div>
-          <div class="ledger-main">
-            <h3>Vanta</h3>
-            <p class="ledger-scope">B2B SaaS · Security Compliance · Seed &amp; Series A Startups</p>
-            <p class="ledger-summary">
-              Mapped TAM, SAM, and SOM for early-stage software teams hitting enterprise security questionnaires, separating fit criteria from timing signals so outreach only fires when compliance urgency is real.
-            </p>
-          </div>
-          <div class="ledger-tags">
-            <span>TAM / SAM / SOM</span>
-            <span>Fit vs. Timing</span>
-            <span>Two-Table Clay</span>
-          </div>
-        </li>
-
-        <li class="ledger-row">
-          <div class="ledger-date">
-            <time datetime="2026-12-05">2026-12-05</time>
-            <span class="status">Completed</span>
-          </div>
-          <div class="ledger-main">
-            <h3>Jobber</h3>
-            <p class="ledger-scope">Vertical SaaS · Home Services · HVAC Operators in Austin, TX</p>
-            <p class="ledger-summary">
-              Sourced local trade operators outside standard B2B databases using Google Maps and public web checks, filtering out solo trucks and commercial contractors before contact enrichment.
-            </p>
-          </div>
-          <div class="ledger-tags">
-            <span>Local Sourcing</span>
-            <span>Anti-ICP Rules</span>
-            <span>Cold Copy</span>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section id="method" class="method" aria-labelledby="method-heading">
-      <div class="wrap method-grid">
-        <div class="method-lead">
-          <h2 id="method-heading">How every system gets built</h2>
-          <p>
-            Cheap automation sends more bad emails faster. I start by hand on five real companies to prove what separates a buyer from a dead lead, then automate only the checks that change what a rep does.
-          </p>
-        </div>
-        <div class="method-points">
-          <div class="method-item">
-            <h3>Evidence before enrichment</h3>
-            <p>Pull public pricing, customer stories, job posts, and competitor reviews first so the ICP and anti-ICP come from real buyers rather than guesses.</p>
-          </div>
-          <div class="method-item">
-            <h3>Free gates before paid credits</h3>
-            <p>Run domain checks, HTML script detection, and public APIs before touching paid contact waterfalls so every Clay or Apollo credit lands on qualified accounts.</p>
-          </div>
-          <div class="method-item">
-            <h3>Signal-tied copy in plain words</h3>
-            <p>Tie every opening line to a verifiable fact on the company site or hiring feed, paired with a concrete low-friction offer instead of a generic meeting ask.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact wrap" aria-labelledby="contact-heading">
-      <div class="contact-inner">
-        <h2 id="contact-heading">Open to GTM Engineering roles &amp; agency trials</h2>
-        <p>
-          Building out full written teardowns, Clay templates, and 2-minute walkthrough videos here as each project ships. Reach out directly if you want a custom proof-of-work workflow built for your pipeline.
+    <main id="main-content">
+      <section class="intro enter" style="--enter-delay: 70ms;" aria-labelledby="intro-heading">
+        <h1 id="intro-heading" class="intro-lead">
+          I build outbound systems that decide <em>who to contact</em> and who to skip. Every workflow starts from public market evidence instead of generic list blasts.
+        </h1>
+        <p class="intro-support">
+          Clay table architectures, HubSpot scoring models, and AI research agents tested by hand on real accounts before anything gets automated.
         </p>
-        <div class="contact-links">
-          <a class="btn-primary" href="mailto:trinidadamiel8@gmail.com">Email Amiel</a>
-          <a class="btn-secondary" href="https://github.com/trinidadamiel" rel="noopener noreferrer">GitHub Profile</a>
+      </section>
+
+      <section id="work" class="section enter" style="--enter-delay: 140ms;" aria-labelledby="work-heading">
+        <div class="section-header">
+          <h2 id="work-heading">Selected Work</h2>
+          <span class="section-count tabular">4 case studies</span>
+        </div>
+
+        <div class="work-grid">
+          <button type="button" class="work-card" data-sheet-trigger="work" data-item-id="kameleoon" aria-haspopup="dialog">
+            <div class="card-stage" aria-hidden="true">
+              <div class="mini-flow">
+                <div class="mini-step mini-step-active">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">HTML script check</span>
+                  <span class="mini-val">Optimizely / VWO</span>
+                </div>
+                <div class="mini-step">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">PageSpeed gate</span>
+                  <span class="mini-val">Free pre-filter</span>
+                </div>
+                <div class="mini-step">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">HubSpot route</span>
+                  <span class="mini-val">Lead tiers</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Kameleoon</h3>
+                <span class="status-badge status-active">In progress</span>
+              </div>
+              <p class="card-summary">Live HTML script detection and free PageSpeed gates routed into HubSpot lead tiers.</p>
+              <p class="card-meta tabular">AI Experimentation &amp; CRO · Dec 2026</p>
+            </div>
+          </button>
+
+          <button type="button" class="work-card" data-sheet-trigger="work" data-item-id="muck-rack" aria-haspopup="dialog">
+            <div class="card-stage" aria-hidden="true">
+              <div class="mini-flow">
+                <div class="mini-step mini-step-active">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">Finite SOM</span>
+                  <span class="mini-val">US &amp; CA agencies</span>
+                </div>
+                <div class="mini-step">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">Job-desc parse</span>
+                  <span class="mini-val">Internal PR stack</span>
+                </div>
+                <div class="mini-step">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">Compare offer</span>
+                  <span class="mini-val">10 journalists</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Muck Rack</h3>
+                <span class="status-badge">Completed</span>
+              </div>
+              <p class="card-summary">Finite PR agency market paired with job-post tool signals and a 10-journalist offer.</p>
+              <p class="card-meta tabular">PR &amp; Media Intelligence · Dec 2026</p>
+            </div>
+          </button>
+
+          <button type="button" class="work-card" data-sheet-trigger="work" data-item-id="vanta" aria-haspopup="dialog">
+            <div class="card-stage" aria-hidden="true">
+              <div class="mini-flow">
+                <div class="mini-step mini-step-active">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">TAM / SAM / SOM</span>
+                  <span class="mini-val">Seed &amp; Series A</span>
+                </div>
+                <div class="mini-step">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">Fit vs. timing</span>
+                  <span class="mini-val">Two-table Clay</span>
+                </div>
+                <div class="mini-step">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">Urgency gate</span>
+                  <span class="mini-val">Security reviews</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Vanta</h3>
+                <span class="status-badge">Completed</span>
+              </div>
+              <p class="card-summary">TAM, SAM, and SOM map splitting fit criteria from enterprise compliance timing.</p>
+              <p class="card-meta tabular">Security Compliance · Dec 2026</p>
+            </div>
+          </button>
+
+          <button type="button" class="work-card" data-sheet-trigger="work" data-item-id="jobber" aria-haspopup="dialog">
+            <div class="card-stage" aria-hidden="true">
+              <div class="mini-flow">
+                <div class="mini-step mini-step-active">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">Google Maps</span>
+                  <span class="mini-val">Austin, TX HVAC</span>
+                </div>
+                <div class="mini-step">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">Anti-ICP filter</span>
+                  <span class="mini-val">No solo trucks</span>
+                </div>
+                <div class="mini-step">
+                  <span class="mini-dot"></span>
+                  <span class="mini-label">Cold copy</span>
+                  <span class="mini-val">Local fleet check</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Jobber</h3>
+                <span class="status-badge">Completed</span>
+              </div>
+              <p class="card-summary">Local HVAC sourcing from Google Maps with strict anti-ICP rules before enrichment.</p>
+              <p class="card-meta tabular">Home Services SaaS · Dec 2026</p>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <section id="notes" class="section enter" style="--enter-delay: 200ms;" aria-labelledby="notes-heading">
+        <div class="section-header">
+          <h2 id="notes-heading">Notes &amp; Teardowns</h2>
+          <span class="section-count tabular">How systems get built</span>
+        </div>
+
+        <p class="notes-thesis">
+          Cheap automation sends more bad emails faster. I start by hand on five real companies to prove what separates a buyer from a dead lead, then automate only the checks that change what a rep does.
+        </p>
+
+        <div class="notes-list" data-sliding-list>
+          <div class="notes-highlight" aria-hidden="true"></div>
+
+          <button type="button" class="note-row" data-sheet-trigger="note" data-item-id="evidence-before-enrichment" aria-haspopup="dialog">
+            <div class="note-row-main">
+              <h3>Evidence before enrichment</h3>
+              <p>Pull public pricing, customer stories, job posts, and competitor reviews before writing ICP rules.</p>
+            </div>
+            <span class="note-row-action" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 11L11 5M6 5h5v5"/>
+              </svg>
+            </span>
+          </button>
+
+          <button type="button" class="note-row" data-sheet-trigger="note" data-item-id="free-gates-before-paid-credits" aria-haspopup="dialog">
+            <div class="note-row-main">
+              <h3>Free gates before paid credits</h3>
+              <p>Run domain checks, HTML script detection, and public APIs before touching paid contact waterfalls.</p>
+            </div>
+            <span class="note-row-action" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 11L11 5M6 5h5v5"/>
+              </svg>
+            </span>
+          </button>
+
+          <button type="button" class="note-row" data-sheet-trigger="note" data-item-id="signal-tied-copy" aria-haspopup="dialog">
+            <div class="note-row-main">
+              <h3>Signal-tied copy in plain words</h3>
+              <p>Tie every opening line to a verifiable site or hiring fact, paired with a concrete low-friction offer.</p>
+            </div>
+            <span class="note-row-action" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 11L11 5M6 5h5v5"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <section id="connect" class="section enter" style="--enter-delay: 240ms;" aria-labelledby="connect-heading">
+        <div class="section-header">
+          <h2 id="connect-heading">Connect</h2>
+        </div>
+
+        <p class="connect-copy">
+          Open to GTM Engineering roles and agency trials. Reach out if you want a custom proof-of-work workflow built for your pipeline.
+        </p>
+
+        <div class="connect-pills">
+          <a class="pill pill-primary" href="mailto:trinidadamiel8@gmail.com" data-magnetic>
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="3.5" width="12" height="9" rx="1.5"/>
+              <path d="M2.5 4.5L8 8.75L13.5 4.5"/>
+            </svg>
+            <span>trinidadamiel8@gmail.com</span>
+          </a>
+
+          <button type="button" class="pill" data-magnetic data-copy-email="trinidadamiel8@gmail.com">
+            <svg class="icon-copy" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/>
+              <path d="M10.5 5.5V3.75A1.25 1.25 0 0 0 9.25 2.5h-5.5A1.25 1.25 0 0 0 2.5 3.75v5.5A1.25 1.25 0 0 0 3.75 10.5H5.5"/>
+            </svg>
+            <svg class="icon-check" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3.5 8.5L6.5 11.5L12.5 4.5"/>
+            </svg>
+            <span class="copy-label">Copy email</span>
+          </button>
+
+          <a class="pill" href="https://github.com/trinidadamiel" target="_blank" rel="noopener noreferrer" data-magnetic>
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6.2 12.6c-2.6.8-2.6-1.3-3.7-1.6m7.4 3.2v-2.1a1.9 1.9 0 0 0-.5-1.5c1.8-.2 3.7-.9 3.7-4a3.1 3.1 0 0 0-.8-2.2 2.9 2.9 0 0 0-.1-2.1s-.7-.2-2.2.8a7.6 7.6 0 0 0-4 0c-1.5-1-2.2-.8-2.2-.8a2.9 2.9 0 0 0-.1 2.1 3.1 3.1 0 0 0-.8 2.2c0 3.1 1.9 3.8 3.7 4a1.9 1.9 0 0 0-.5 1.5v2.1"/>
+            </svg>
+            <span>GitHub</span>
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 11L11 5M6 5h5v5"/>
+            </svg>
+          </a>
+        </div>
+        <span class="sr-only" aria-live="polite" id="copy-status"></span>
+      </section>
+    </main>
+
+    <footer class="site-footer enter" style="--enter-delay: 260ms;">
+      <p class="tabular">Aim Trinidad · Updated Dec 2026</p>
+    </footer>
+  </div>
+
+  <dialog id="detail-sheet" class="detail-sheet" aria-labelledby="sheet-title">
+    <div class="sheet-panel">
+      <div class="sheet-header">
+        <h2 id="sheet-title" class="sheet-title"></h2>
+        <button type="button" class="sheet-close" data-sheet-close aria-label="Close detail sheet">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4l8 8M12 4l-8 8"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="sheet-meta-row">
+        <span id="sheet-scope" class="sheet-scope"></span>
+        <div class="sheet-meta-badges">
+          <span id="sheet-date" class="sheet-date tabular"></span>
+          <span id="sheet-status" class="status-badge"></span>
         </div>
       </div>
-    </section>
-  </main>
 
-  <footer class="site-footer wrap">
-    <p>Amiel Trinidad · Built as plain HTML &amp; CSS on GitHub Pages.</p>
-    <p class="footer-date">Updated 2026-12-13</p>
-  </footer>
+      <div id="sheet-body" class="sheet-body"></div>
+
+      <div class="sheet-footer">
+        <div class="sheet-nav">
+          <button type="button" class="sheet-nav-btn" data-sheet-prev aria-label="Previous item">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9.5 3.5L5 8l4.5 4.5"/>
+            </svg>
+            <span>Prev</span>
+          </button>
+          <span id="sheet-counter" class="sheet-counter tabular"></span>
+          <button type="button" class="sheet-nav-btn" data-sheet-next aria-label="Next item">
+            <span>Next</span>
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6.5 3.5L11 8l-4.5 4.5"/>
+            </svg>
+          </button>
+        </div>
+        <span class="sheet-hint">Esc to close</span>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
 </body>
 </html>
