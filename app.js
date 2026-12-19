@@ -2,27 +2,27 @@ const WORK_ITEMS = [
   {
     id: "kameleoon",
     title: "Kameleoon",
-    scope: "B2B SaaS · AI Experimentation & CRO · North America Mid-Market E-Commerce",
-    date: "2026-12-13",
-    status: "In progress",
-    active: true,
+    scope: "B2B SaaS · AI Experimentation & CRO · North America Mid-Market E-Commerce (~800-brand finite SOM running Optimizely, VWO, or AB Tasty)",
+    date: "2026-12-16",
+    status: "Completed",
+    active: false,
     summary:
-      "Designed an outbound pipeline around live HTML script detection (Optimizely, VWO, AB Tasty, Adobe Target) paired with free PageSpeed checks before spending paid credits on job-board signals, routed into HubSpot custom properties and lead tiers.",
+      "Built an outbound system around live HTML script detection and free PageSpeed checks for ~800 North American e-commerce brands running competitor testing tools, routed into HubSpot tiers and paired with a ~52-word script-load breakdown offer.",
     steps: [
       {
         name: "Live HTML script detection",
-        detail: "Inspect account storefronts directly for Optimizely, VWO, AB Tasty, and Adobe Target snippets before touching paid enrichment."
+        detail: "Check storefront HTML directly for Optimizely, VWO, AB Tasty, and Adobe Target scripts to isolate a finite ~800-brand North American e-commerce market and filter out agencies before spending credits."
       },
       {
-        name: "Free PageSpeed pre-filter",
-        detail: "Run automated PageSpeed checks as a zero-credit gate so paid job-board signals only run on accounts that clear technical fit."
+        name: "Free PageSpeed gate and hiring signals",
+        detail: "Run Google PageSpeed Insights as a free mobile load-time check before paid CRO hiring signals, routing scored leads and custom properties into HubSpot tiers."
       },
       {
-        name: "HubSpot scoring and routing",
-        detail: "Write signal outputs to HubSpot custom properties and assign lead tiers so reps focus on active mid-market e-commerce buyers."
+        name: "Signal-tied breakdown offer",
+        detail: "Tie mobile load delay directly to the active testing script in a ~52-word plain-text email offering a short script-load breakdown instead of a generic call ask."
       }
     ],
-    tags: ["HTML Tech Detection", "PageSpeed Gate", "HubSpot Scoring"]
+    tags: ["HTML Tech Detection", "PageSpeed Gate", "Offer Design"]
   },
   {
     id: "muck-rack",
@@ -103,37 +103,37 @@ const WORK_ITEMS = [
 
 const NOTE_ITEMS = [
   {
-    id: "evidence-before-enrichment",
-    title: "Evidence before enrichment",
-    scope: "Build Principle · ICP & Anti-ICP",
+    id: "start-with-the-audience",
+    title: "Start with the audience, not the tool stack",
+    scope: "Build Principle · Audience First",
     status: "Note",
     summary:
-      "Pull public pricing, customer stories, job posts, and competitor reviews first so the ICP and anti-ICP come from real buyers rather than guesses.",
+      "Understand the buyer's day-to-day, public signals, and real objections before opening a database or writing a single line of copy.",
     principle:
-      "Start by hand on five real companies to prove what separates a buyer from a dead lead, then automate only the checks that change what a rep does.",
-    tags: ["Public Evidence", "ICP Diagnosis", "Manual First"]
+      "Most outbound fails before a tool ever opens because nobody stopped to understand how the buyer actually thinks or what they are already investing in. Start with public proof, customer stories, job posts, and real objections so positioning and targeting come from the audience instead of guesses.",
+    tags: ["Audience Research", "Public Proof", "Positioning"]
   },
   {
-    id: "free-gates-before-paid-credits",
-    title: "Free gates before paid credits",
-    scope: "Build Principle · Waterfall Economics",
+    id: "manual-then-deterministic-checks",
+    title: "Do it by hand, then gate it with real checks",
+    scope: "Build Principle · Deterministic Checks",
     status: "Note",
     summary:
-      "Run domain checks, HTML script detection, and public APIs before touching paid contact waterfalls so every Clay or Apollo credit lands on qualified accounts.",
+      "Run free domain, HTML, and qualification gates before spending paid credits, and enforce pass/fail checks so bad accounts never slip into a campaign.",
     principle:
-      "Cheap automation sends more bad emails faster. Free technical and web gates cut bad accounts early so paid enrichment stays focused on real fits.",
-    tags: ["Zero-Credit Gates", "HTML Checks", "Clay Waterfalls"]
+      "Work the first batch manually so you can question every rule and cut steps that do not earn their keep. Once the pattern holds, lock each decision into deterministic checks (free domain validation, live HTML detection, clear pass/fail gates) before paying for enrichment or letting an agent push leads forward.",
+    tags: ["Manual First", "Zero-Credit Gates", "Pass/Fail Checks"]
   },
   {
-    id: "signal-tied-copy",
-    title: "Signal-tied copy in plain words",
-    scope: "Build Principle · Outbound Messaging",
+    id: "wire-every-list-to-revenue",
+    title: "Wire every list back to revenue",
+    scope: "Build Principle · Revenue Attribution",
     status: "Note",
     summary:
-      "Tie every opening line to a verifiable fact on the company site or hiring feed, paired with a concrete low-friction offer instead of a generic meeting ask.",
+      "Judge a list by real conversations and closed-won deals instead of open rates, then feed winning accounts back into the next lookalike loop.",
     principle:
-      "Plain language built around one real observation earns attention faster than fake personalization. Give the buyer a small, useful next step.",
-    tags: ["Verifiable Facts", "Offer Design", "Plain Writing"]
+      "Open rates and raw send volume hide bad targeting. Tag every lead with its source list and segment from first touch through booked meetings and closed-won deals, then use the accounts that actually close as the seed for the next campaign.",
+    tags: ["Source Attribution", "Closed-Won Loop", "Lookalike Seeding"]
   }
 ];
 

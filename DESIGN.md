@@ -1,6 +1,6 @@
 # Design System: trinidadamiel.github.io
 
-This document records the design system built for Aim Trinidad's single-page GTM Engineering and RevOps portfolio.
+This document records the design system built for Aim Trinidad's single-page Growth and GTM portfolio.
 
 ## Direction & Surface Mode
 
@@ -37,7 +37,7 @@ Strictly two Google Fonts are loaded. Zero monospace fonts are used anywhere.
 
 - **Display / Editorial Serif (`--font-serif`):** `Newsreader` (optical sizing `6..72`, weights `400..500`, upright and true italic).
   - Wordmark: `1.35rem`, `-0.015em` tracking.
-  - Hero lead (`h1`): `clamp(1.5rem, 3.4vw, 1.84rem)`, `1.36` line-height, `-0.018em` tracking, true italic Persimmon emphasis on `<em>who to contact</em>`.
+  - Hero lead (`h1`): `clamp(1.5rem, 3.4vw, 1.84rem)`, `1.36` line-height, `-0.018em` tracking, true italic Persimmon emphasis on `<em>the audience</em>`.
   - Section headings (`h2`): `1.25rem`, `1.3` line-height.
   - Card titles (`h3`): `1.15rem`, `1.25` line-height.
   - Sheet title: `clamp(1.5rem, 3.6vw, 1.8rem)`, `1.2` line-height.
@@ -54,8 +54,8 @@ Strictly two Google Fonts are loaded. Zero monospace fonts are used anywhere.
 
 ## Components & Sections
 
-1. **Quiet Header:** Name (`Aim Trinidad`) + role subtitle (`GTM Engineering & RevOps`) on the left, subtle Persimmon dot + `Canada · PT / ET` on the right. Stacks cleanly below `560px`.
-2. **Short Intro:** Two-sentence Newsreader lead plus one plain-spoken DM Sans supporting sentence.
+1. **Quiet Header:** Name (`Aim Trinidad`) + role subtitle (`Growth & GTM`) on the left, subtle Persimmon dot + `Canada · PT / ET` on the right. Stacks cleanly below `560px`.
+2. **Short Intro:** One-sentence Newsreader lead plus a two-sentence plain-spoken DM Sans background paragraph.
 3. **Selected Work (2x2 Grid):** Four semantic `<button>` cards (Kameleoon, Muck Rack, Vanta, Jobber) collapsing to 1 column below `560px`. Each contains an inset HTML/CSS workflow preview stage, Newsreader title, status badge, 1-line summary, and tabular metadata.
 4. **In-Page Detail Sheet (`<dialog>`):** Opens from any work card or note row. Displays full scope, date, status, summary, numbered system steps or build principle callout, signal tags, Prev/Next switching (plus Left/Right arrow keys), and Esc/backdrop dismissal with focus restoration.
 5. **Notes & Teardowns:** Thesis paragraph plus three clickable rows backed by a single sliding highlight layer.

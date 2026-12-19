@@ -1,4 +1,4 @@
-# Aim Trinidad: GTM Engineering & RevOps Portfolio
+# Aim Trinidad: Growth & GTM Portfolio
 
 Single-page static portfolio hosted on GitHub Pages at `https://trinidadamiel.github.io`.
 

@@ -596,7 +596,7 @@ body.sheet-open {
 /* Morphing Detail Sheet (<dialog>) */
 .detail-sheet {
   width: min(100% - 2rem, 36rem);
-  max-height: min(86dvh, 44rem);
+  max-height: min(88dvh, 49rem);
   padding: 0;
   margin: auto;
   border: 1px solid var(--border-strong);
