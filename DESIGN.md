@@ -57,16 +57,14 @@ Strictly two Google Fonts are loaded. Zero monospace fonts are used anywhere.
 1. **Quiet Header:** Name (`Aim Trinidad`) + role subtitle (`Growth & GTM`) on the left, subtle Persimmon dot + `Canada · PT / ET` on the right. Stacks cleanly below `560px`.
 2. **Short Intro:** One-sentence Newsreader lead plus a two-sentence plain-spoken DM Sans background paragraph.
 3. **Selected Work (2x2 Grid):** Four semantic `<button>` cards (Kameleoon, Muck Rack, Vanta, Jobber) collapsing to 1 column below `560px`. Each contains an inset HTML/CSS workflow preview stage, Newsreader title, status badge, 1-line summary, and tabular metadata.
-4. **In-Page Detail Sheet (`<dialog>`):** Opens from any work card or note row. Displays full scope, date, status, summary, numbered system steps or build principle callout, signal tags, Prev/Next switching (plus Left/Right arrow keys), and Esc/backdrop dismissal with focus restoration.
-5. **Notes & Teardowns:** Thesis paragraph plus three clickable rows backed by a single sliding highlight layer.
-6. **Connect:** Availability line plus three `44px` minimum-height pill controls (`Email`, `Copy email` with live-region confirmation, and `GitHub`).
-7. **Quiet Footer:** Single hairline-separated line (`Aim Trinidad · Updated Dec 2026`).
+4. **In-Page Detail Sheet (`<dialog>`):** Opens from any work card. Displays full scope, date, status, summary, numbered system steps, signal tags, Prev/Next switching (plus Left/Right arrow keys), and Esc/backdrop dismissal with focus restoration.
+5. **Connect:** Availability line plus three `44px` minimum-height pill controls (`Email`, `Copy email` with live-region confirmation, and `GitHub`).
+6. **Quiet Footer:** Single hairline-separated line (`Aim Trinidad · Updated Dec 2026`).
 
 ## Motion Grammar
 
 All motion respects `@media (prefers-reduced-motion: reduce)` and keeps content visible if JavaScript does not run.
 
-1. **Soft blur-up entrance:** Initial-paint CSS keyframe (`opacity: 0 -> 1`, `translateY: 8px -> 0`, `blur: 4px -> 0`, `520ms cubic-bezier(0.16, 1, 0.3, 1)`) with capped stagger (`0ms` to `260ms`). No scroll-triggered hiding.
+1. **Soft blur-up entrance:** Initial-paint CSS keyframe (`opacity: 0 -> 1`, `translateY: 8px -> 0`, `blur: 4px -> 0`, `520ms cubic-bezier(0.16, 1, 0.3, 1)`) with capped stagger (`0ms` to `240ms`). No scroll-triggered hiding.
 2. **Morphing detail sheet:** Native `<dialog>` paired with `document.startViewTransition` (`view-transition-name: active-sheet`, `320ms` ease-out) and a Web Animations API FLIP `getBoundingClientRect()` fallback (`300ms` open, `180ms` close).
-3. **Sliding row highlight:** Single absolute backdrop element in `.notes-list` tracking hovered or focused row `offsetTop` and `offsetHeight` via `transform: translate3d(0, Ypx, 0)` (`220ms` ease-out).
-4. **Magnetic Connect pills:** Active only on `@media (pointer: fine)` and standard motion preference; shifts pills up to `+-6px` toward the pointer on `pointermove` and eases back on `pointerleave` (`180ms`).
+3. **Magnetic Connect pills:** Active only on `@media (pointer: fine)` and standard motion preference; shifts pills up to `+-6px` toward the pointer on `pointermove` and eases back on `pointerleave` (`180ms`).

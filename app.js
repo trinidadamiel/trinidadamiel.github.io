@@ -101,42 +101,6 @@ const WORK_ITEMS = [
   }
 ];
 
-const NOTE_ITEMS = [
-  {
-    id: "start-with-the-audience",
-    title: "Start with the audience, not the tool stack",
-    scope: "Build Principle · Audience First",
-    status: "Note",
-    summary:
-      "Understand the buyer's day-to-day, public signals, and real objections before opening a database or writing a single line of copy.",
-    principle:
-      "Most outbound fails before a tool ever opens because nobody stopped to understand how the buyer actually thinks or what they are already investing in. Start with public proof, customer stories, job posts, and real objections so positioning and targeting come from the audience instead of guesses.",
-    tags: ["Audience Research", "Public Proof", "Positioning"]
-  },
-  {
-    id: "manual-then-deterministic-checks",
-    title: "Do it by hand, then gate it with real checks",
-    scope: "Build Principle · Deterministic Checks",
-    status: "Note",
-    summary:
-      "Run free domain, HTML, and qualification gates before spending paid credits, and enforce pass/fail checks so bad accounts never slip into a campaign.",
-    principle:
-      "Work the first batch manually so you can question every rule and cut steps that do not earn their keep. Once the pattern holds, lock each decision into deterministic checks (free domain validation, live HTML detection, clear pass/fail gates) before paying for enrichment or letting an agent push leads forward.",
-    tags: ["Manual First", "Zero-Credit Gates", "Pass/Fail Checks"]
-  },
-  {
-    id: "wire-every-list-to-revenue",
-    title: "Wire every list back to revenue",
-    scope: "Build Principle · Revenue Attribution",
-    status: "Note",
-    summary:
-      "Judge a list by real conversations and closed-won deals instead of open rates, then feed winning accounts back into the next lookalike loop.",
-    principle:
-      "Open rates and raw send volume hide bad targeting. Tag every lead with its source list and segment from first touch through booked meetings and closed-won deals, then use the accounts that actually close as the seed for the next campaign.",
-    tags: ["Source Attribution", "Closed-Won Loop", "Lookalike Seeding"]
-  }
-];
-
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const hasFinePointer = window.matchMedia("(pointer: fine)");
 
@@ -204,13 +168,6 @@ function renderSheetContent(collection, index) {
     sheetBody.appendChild(diagram);
   }
 
-  if (item.principle) {
-    const box = document.createElement("div");
-    box.className = "sheet-note-box";
-    box.textContent = item.principle;
-    sheetBody.appendChild(box);
-  }
-
   if (item.tags?.length) {
     const tagWrap = document.createElement("div");
     tagWrap.className = "sheet-tags";
@@ -244,13 +201,12 @@ function animateFlipOpen(triggerEl) {
   );
 }
 
-function openSheet(type, id, triggerEl) {
+function openSheet(id, triggerEl) {
   if (!dialog) return;
-  const collection = type === "note" ? NOTE_ITEMS : WORK_ITEMS;
-  const index = collection.findIndex((item) => item.id === id);
+  const index = WORK_ITEMS.findIndex((item) => item.id === id);
   if (index === -1) return;
 
-  activeCollection = collection;
+  activeCollection = WORK_ITEMS;
   activeIndex = index;
   lastTriggerEl = triggerEl;
 
@@ -338,7 +294,7 @@ function stepSheet(delta) {
 
 document.querySelectorAll("[data-sheet-trigger]").forEach((trigger) => {
   trigger.addEventListener("click", () => {
-    openSheet(trigger.dataset.sheetTrigger, trigger.dataset.itemId, trigger);
+    openSheet(trigger.dataset.itemId, trigger);
   });
 });
 
@@ -368,39 +324,7 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-/* 2. Sliding Hover & Focus Highlight for Notes / Teardowns */
-const slidingList = document.querySelector("[data-sliding-list]");
-if (slidingList) {
-  const highlight = slidingList.querySelector(".notes-highlight");
-  const rows = slidingList.querySelectorAll(".note-row");
-
-  const moveHighlight = (row) => {
-    if (!highlight || !row) return;
-    const top = row.offsetTop;
-    const height = row.offsetHeight;
-    highlight.style.height = `${height}px`;
-    highlight.style.transform = `translate3d(0, ${top}px, 0)`;
-    highlight.classList.add("is-visible");
-  };
-
-  const hideHighlight = () => {
-    highlight?.classList.remove("is-visible");
-  };
-
-  rows.forEach((row) => {
-    row.addEventListener("pointerenter", () => moveHighlight(row));
-    row.addEventListener("focus", () => moveHighlight(row));
-  });
-
-  slidingList.addEventListener("pointerleave", hideHighlight);
-  slidingList.addEventListener("focusout", (event) => {
-    if (!slidingList.contains(event.relatedTarget)) {
-      hideHighlight();
-    }
-  });
-}
-
-/* 3. Magnetic Connect Pills (fine pointer + non-reduced-motion only, max +-6px) */
+/* 2. Magnetic Connect Pills (fine pointer + non-reduced-motion only, max +-6px) */
 const MAX_PULL = 6;
 
 document.querySelectorAll("[data-magnetic]").forEach((pill) => {
@@ -422,7 +346,7 @@ document.querySelectorAll("[data-magnetic]").forEach((pill) => {
   pill.addEventListener("pointercancel", reset);
 });
 
-/* 4. Copy Email Pill with instant accessible feedback */
+/* 3. Copy Email Pill with instant accessible feedback */
 const copyBtn = document.querySelector("[data-copy-email]");
 const copyStatus = document.getElementById("copy-status");
 

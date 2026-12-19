@@ -407,101 +407,6 @@ body.sheet-open {
   color: var(--ink-dim);
 }
 
-/* Notes & Teardowns: Sliding Row Highlight */
-.notes-thesis {
-  margin: 0 0 1.25rem;
-  font-size: 0.94rem;
-  line-height: 1.62;
-  color: var(--ink-muted);
-}
-
-.notes-list {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  margin-inline: -0.75rem;
-}
-
-.notes-highlight {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 0;
-  border-radius: 12px;
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  opacity: 0;
-  pointer-events: none;
-  transform: translate3d(0, 0, 0);
-  transition:
-    transform 220ms var(--ease-out),
-    height 220ms var(--ease-out),
-    opacity 160ms ease;
-}
-
-.notes-highlight.is-visible {
-  opacity: 1;
-}
-
-.note-row {
-  position: relative;
-  z-index: 1;
-  appearance: none;
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem;
-  width: 100%;
-  min-height: 44px;
-  padding: 0.85rem 0.75rem;
-  margin: 0;
-  border: 0;
-  border-radius: 12px;
-  background: transparent;
-  font: inherit;
-  color: inherit;
-  text-align: left;
-  cursor: pointer;
-}
-
-.note-row-main h3 {
-  margin: 0 0 0.2rem;
-  font-family: var(--font-sans);
-  font-size: 0.95rem;
-  font-weight: 500;
-  line-height: 1.4;
-  color: var(--ink);
-  transition: color 180ms ease;
-}
-
-.note-row:hover .note-row-main h3,
-.note-row:focus-visible .note-row-main h3 {
-  color: var(--accent-hover);
-}
-
-.note-row-main p {
-  margin: 0;
-  font-size: 0.875rem;
-  line-height: 1.5;
-  color: var(--ink-muted);
-}
-
-.note-row-action {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--ink-dim);
-  padding-top: 0.15rem;
-  flex-shrink: 0;
-  transition: transform 200ms var(--ease-out), color 180ms ease;
-}
-
-.note-row:hover .note-row-action,
-.note-row:focus-visible .note-row-action {
-  color: var(--accent);
-  transform: translate(2px, -2px);
-}
-
 /* Connect: Magnetic Pills */
 .connect-copy {
   margin: 0 0 1.25rem;
@@ -768,16 +673,6 @@ body.sheet-open {
   border: 1px solid var(--border);
 }
 
-.sheet-note-box {
-  padding: 0.95rem 1rem;
-  border-radius: 12px;
-  background-color: var(--surface-stage);
-  border: 1px solid var(--border);
-  font-size: 0.88rem;
-  line-height: 1.6;
-  color: var(--ink-muted);
-}
-
 .sheet-footer {
   display: flex;
   align-items: center;
@@ -857,14 +752,6 @@ body.sheet-open {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .notes-list {
-    margin-inline: -0.5rem;
-  }
-
-  .note-row {
-    padding-inline: 0.5rem;
-  }
-
   .detail-sheet {
     width: calc(100% - 1.25rem);
     max-height: 88dvh;
@@ -916,14 +803,11 @@ body.sheet-open {
   }
 
   .work-card,
-  .pill,
-  .notes-highlight,
-  .note-row-action {
+  .pill {
     transition: color 120ms ease, background-color 120ms ease, border-color 120ms ease, opacity 120ms ease;
   }
 
-  .work-card:hover,
-  .note-row:hover .note-row-action {
+  .work-card:hover {
     transform: none;
   }
 
