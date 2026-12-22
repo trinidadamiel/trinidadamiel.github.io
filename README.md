@@ -4,11 +4,11 @@ Single-page static portfolio hosted on GitHub Pages at `https://trinidadamiel.gi
 
 ## What is inside
 
-- `index.html`: Single-column portfolio covering Selected Work (Kameleoon, Muck Rack, Vanta, Jobber), Connect pills, and an in-page detail sheet (`<dialog>`).
+- `index.html`: Single-column portfolio covering Live Builds (Alltus County Account Briefs and GTM Engine external links), Selected Work (Kameleoon, Muck Rack, Vanta, Jobber), Connect pills, and an in-page detail sheet (`<dialog>`).
 - `styles.css`: Deep Pine (`#111915`) and Persimmon (`#DF7B4A`) dark palette with Newsreader and DM Sans typography.
 - `app.js`: Small ES module handling the morphing detail sheet (View Transitions with WAAPI FLIP fallback), magnetic Connect pills, and one-click email copy.
-- `assets/favicon.svg` and `assets/share.jpg`: Site icon and Open Graph preview image.
-- `DESIGN.md`: Documented tokens, typography scale, spacing rhythm, and motion rules.
+- `assets/favicon.svg` and `assets/share.jpg`: Site icon and 1200x630 Open Graph preview image.
+- `DESIGN.md`: Documented tokens, typography scale, spacing rhythm, components, and motion rules.
 - `.nojekyll`: Serves static HTML, CSS, and JS directly on GitHub Pages with no build step.
 
 ## Local preview

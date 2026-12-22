@@ -258,6 +258,7 @@ body.sheet-open {
   padding: 0.7rem;
   margin: 0;
   text-align: left;
+  text-decoration: none;
   font: inherit;
   color: inherit;
   background-color: var(--surface);
@@ -289,7 +290,8 @@ body.sheet-open {
   transition: border-color 200ms ease;
 }
 
-.work-card:hover .card-stage {
+.work-card:hover .card-stage,
+.work-card:focus-visible .card-stage {
   border-color: var(--border-strong);
 }
 
@@ -329,7 +331,8 @@ body.sheet-open {
   opacity: 1;
 }
 
-.work-card:hover .mini-dot {
+.work-card:hover .mini-dot,
+.work-card:focus-visible .mini-dot {
   opacity: 0.9;
 }
 
@@ -344,6 +347,26 @@ body.sheet-open {
 .mini-val {
   color: var(--ink-dim);
   white-space: nowrap;
+}
+
+/* Live Builds: proof rows reuse the recessed stage with wrapping text */
+.proof-step {
+  grid-template-columns: 7px minmax(0, 1fr);
+  align-items: start;
+  font-size: 0.69rem;
+  line-height: 1.35;
+}
+
+.proof-step .mini-dot {
+  margin-top: 0.38em;
+}
+
+.proof-text {
+  color: var(--ink);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  white-space: normal;
+  overflow-wrap: break-word;
 }
 
 .card-body {
@@ -371,7 +394,8 @@ body.sheet-open {
   transition: color 180ms ease;
 }
 
-.work-card:hover .card-body h3 {
+.work-card:hover .card-body h3,
+.work-card:focus-visible .card-body h3 {
   color: var(--accent-hover);
 }
 
@@ -405,6 +429,30 @@ body.sheet-open {
   margin: auto 0 0;
   font-size: 0.78rem;
   color: var(--ink-dim);
+}
+
+.live-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  width: fit-content;
+  color: var(--ink-muted);
+  transition: color 180ms ease;
+}
+
+.live-cue svg {
+  flex-shrink: 0;
+  transition: transform 200ms var(--ease-out);
+}
+
+.work-card:hover .live-cue,
+.work-card:focus-visible .live-cue {
+  color: var(--accent-hover);
+}
+
+.work-card:hover .live-cue svg,
+.work-card:focus-visible .live-cue svg {
+  transform: translate(2px, -2px);
 }
 
 /* Connect: Magnetic Pills */
@@ -808,6 +856,11 @@ body.sheet-open {
   }
 
   .work-card:hover {
+    transform: none;
+  }
+
+  .work-card:hover .live-cue svg,
+  .work-card:focus-visible .live-cue svg {
     transform: none;
   }
 

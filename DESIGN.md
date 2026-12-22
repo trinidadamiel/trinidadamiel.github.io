@@ -16,7 +16,7 @@ All surface, ink, and accent tokens live on `:root` (`[data-palette="pine"]`) in
 | --- | --- | --- | --- |
 | `--bg` | `#111915` | Page ground | Base |
 | `--surface` | `#17221C` | Resting card and pill fill | Surface |
-| `--surface-stage` | `#131D17` | Recessed workflow preview frame inside cards and detail sheets | Inset surface |
+| `--surface-stage` | `#131D17` | Recessed proof preview frame inside cards and detail sheets | Inset surface |
 | `--surface-elevated` | `#1D2B24` | Card hover surface and modal detail sheet panel | Elevated surface |
 | `--ink` | `#EFEAE0` | Primary headings and lead text | 14.92:1 / 13.66:1 |
 | `--ink-muted` | `#A9A69B` | Body paragraphs, card descriptions, secondary labels | 7.34:1 / 6.72:1 |
@@ -43,7 +43,7 @@ Strictly two Google Fonts are loaded. Zero monospace fonts are used anywhere.
   - Sheet title: `clamp(1.5rem, 3.6vw, 1.8rem)`, `1.2` line-height.
 - **Body / UI / Metadata Sans (`--font-sans`):** `DM Sans` (optical sizing `9..40`, weights `400..600`).
   - Supporting copy and descriptions: `0.875rem` to `0.965rem`, `1.5` to `1.65` line-height.
-  - Dates, counters (`1 / 4`), and numeric labels apply `.tabular` (`font-variant-numeric: tabular-nums`).
+  - Dates, counters (`1 / 4`), proof preview rows, and numeric labels apply `.tabular` (`font-variant-numeric: tabular-nums`).
 
 ## Spacing, Elevation & Radii
 
@@ -54,17 +54,23 @@ Strictly two Google Fonts are loaded. Zero monospace fonts are used anywhere.
 
 ## Components & Sections
 
-1. **Quiet Header:** Name (`Aim Trinidad`) + role subtitle (`Growth & GTM`) on the left, subtle Persimmon dot + `Canada · PT / ET` on the right. Stacks cleanly below `560px`.
+1. **Quiet Header:** Name (`Aim Trinidad`) + role subtitle (`Growth & GTM`) on the left, subtle Persimmon dot + `Canada | PT / ET` on the right. Stacks cleanly below `560px`.
 2. **Short Intro:** One-sentence Newsreader lead plus a two-sentence plain-spoken DM Sans background paragraph.
-3. **Selected Work (2x2 Grid):** Four semantic `<button>` cards (Kameleoon, Muck Rack, Vanta, Jobber) collapsing to 1 column below `560px`. Each contains an inset HTML/CSS workflow preview stage, Newsreader title, status badge, 1-line summary, and tabular metadata.
-4. **In-Page Detail Sheet (`<dialog>`):** Opens from any work card. Displays full scope, date, status, summary, numbered system steps, signal tags, Prev/Next switching (plus Left/Right arrow keys), and Esc/backdrop dismissal with focus restoration.
-5. **Connect:** Availability line plus three `44px` minimum-height pill controls (`Email`, `Copy email` with live-region confirmation, and `GitHub`).
-6. **Quiet Footer:** Single hairline-separated line (`Aim Trinidad · Updated Dec 2026`).
+3. **Live Builds (Two-Column Grid):** Two semantic `<a>` cards (Alltus County Account Briefs and GTM Engine) linking directly to the live pages with `target="_blank"` and `rel="noopener noreferrer"`. They share the Selected Work card style: hairline border, hover lift, recessed `.card-stage` proof rows with wrapped DM Sans tabular text, Newsreader title, active status badge (`Live page` or `Live app`), one-line summary, and an external arrow cue at the bottom. Collapses to 1 column below `560px`.
+4. **Selected Work (2x2 Grid):** Four semantic `<button>` cards (Kameleoon, Muck Rack, Vanta, Jobber) collapsing to 1 column below `560px`. Each contains an inset HTML/CSS workflow preview stage, Newsreader title, status badge, 1-line summary, and tabular metadata.
+5. **In-Page Detail Sheet (`<dialog>`):** Opens from any work card. Displays full scope, date, status, summary, numbered system steps, signal tags, Prev/Next switching (plus Left/Right arrow keys), and Esc/backdrop dismissal with focus restoration.
+6. **Connect:** Availability line plus three `44px` minimum-height pill controls (`Email`, `Copy email` with live-region confirmation, and `GitHub`).
+7. **Quiet Footer:** Single hairline-separated line (`Aim Trinidad | Updated Dec 2026`).
+
+## Copy Punctuation
+
+Visible UI copy, metadata, documentation, and the Open Graph card use plain dashes (`-`), pipes (`|`), or commas only. No em dashes, en dashes, or middle dots are used.
 
 ## Motion Grammar
 
 All motion respects `@media (prefers-reduced-motion: reduce)` and keeps content visible if JavaScript does not run.
 
 1. **Soft blur-up entrance:** Initial-paint CSS keyframe (`opacity: 0 -> 1`, `translateY: 8px -> 0`, `blur: 4px -> 0`, `520ms cubic-bezier(0.16, 1, 0.3, 1)`) with capped stagger (`0ms` to `240ms`). No scroll-triggered hiding.
-2. **Morphing detail sheet:** Native `<dialog>` paired with `document.startViewTransition` (`view-transition-name: active-sheet`, `320ms` ease-out) and a Web Animations API FLIP `getBoundingClientRect()` fallback (`300ms` open, `180ms` close).
+2. **Morphing detail sheet:** Native `<dialog>` paired with `document.startViewTransition` (`view-transition-name: active-sheet`, `320ms` ease-out) and a Web Animations API FLIP `getBoundingClientRect()` fallback (`300ms` open, `180ms` close). View transition `ready` and `finished` promises guard both resolve and reject paths so aborted transitions never leave stray view-transition names or console errors.
 3. **Magnetic Connect pills:** Active only on `@media (pointer: fine)` and standard motion preference; shifts pills up to `+-6px` toward the pointer on `pointermove` and eases back on `pointerleave` (`180ms`).
+4. **Live Build card cue:** Card hover or keyboard focus lifts the card `2px`, tints the title and external arrow in Persimmon hover ink, and nudges the arrow `2px` up and right. Reduced motion keeps the state change without the transforms.

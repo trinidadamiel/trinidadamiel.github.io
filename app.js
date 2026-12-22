@@ -2,7 +2,7 @@ const WORK_ITEMS = [
   {
     id: "kameleoon",
     title: "Kameleoon",
-    scope: "B2B SaaS · AI Experimentation & CRO · North America Mid-Market E-Commerce (~800-brand finite SOM running Optimizely, VWO, or AB Tasty)",
+    scope: "B2B SaaS | AI Experimentation & CRO | North America Mid-Market E-Commerce (~800-brand finite SOM running Optimizely, VWO, or AB Tasty)",
     date: "2026-12-16",
     status: "Completed",
     active: false,
@@ -27,7 +27,7 @@ const WORK_ITEMS = [
   {
     id: "muck-rack",
     title: "Muck Rack",
-    scope: "B2B SaaS · PR & Media Intelligence · US & Canada PR Agencies",
+    scope: "B2B SaaS | PR & Media Intelligence | US & Canada PR Agencies",
     date: "2026-12-07",
     status: "Completed",
     active: false,
@@ -52,7 +52,7 @@ const WORK_ITEMS = [
   {
     id: "vanta",
     title: "Vanta",
-    scope: "B2B SaaS · Security Compliance · Seed & Series A Startups",
+    scope: "B2B SaaS | Security Compliance | Seed & Series A Startups",
     date: "2026-12-05",
     status: "Completed",
     active: false,
@@ -77,7 +77,7 @@ const WORK_ITEMS = [
   {
     id: "jobber",
     title: "Jobber",
-    scope: "Vertical SaaS · Home Services · HVAC Operators in Austin, TX",
+    scope: "Vertical SaaS | Home Services | HVAC Operators in Austin, TX",
     date: "2026-12-05",
     status: "Completed",
     active: false,
@@ -225,10 +225,17 @@ function openSheet(id, triggerEl) {
       dialog.style.viewTransitionName = "active-sheet";
       show();
     });
-    transition.finished.finally(() => {
-      dialog.style.viewTransitionName = "";
-      triggerEl.style.viewTransitionName = "";
-    });
+    transition.ready.catch(() => {});
+    transition.finished.then(
+      () => {
+        dialog.style.viewTransitionName = "";
+        triggerEl.style.viewTransitionName = "";
+      },
+      () => {
+        dialog.style.viewTransitionName = "";
+        triggerEl.style.viewTransitionName = "";
+      }
+    );
   } else {
     show();
     animateFlipOpen(triggerEl);
@@ -261,12 +268,14 @@ function closeSheet() {
       dialog.close();
       document.body.classList.remove("sheet-open");
     });
-    transition.finished.finally(() => {
+    const cleanupClose = () => {
       if (lastTriggerEl) {
         lastTriggerEl.style.viewTransitionName = "";
         lastTriggerEl.focus({ preventScroll: true });
       }
-    });
+    };
+    transition.ready.catch(() => {});
+    transition.finished.then(cleanupClose, cleanupClose);
   } else if (!prefersReducedMotion.matches) {
     const anim = dialog.animate(
       [
